@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main(){
+    char arr[n];
+    int size;
+    cout<<"enter the size of array";
+    cin>>n;
+    for(int i=0;i<8;i++){
+        cout<<"enter alphapets:"<<array[i]<<endl;
+    }
+    return 0;
+}
